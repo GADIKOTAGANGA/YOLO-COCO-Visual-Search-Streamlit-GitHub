@@ -1,9 +1,7 @@
 # YOLO-COCO-Visual-Search-Streamlit-GitHub
 . AIM
 To develop an AI-based image classification system using PyTorch and Deep Learning techniques to identify and classify images into three categories: Cats, Dogs, and Pandas. The system uses Transfer Learning with the pre-trained ResNet18 architecture to extract image features and classify unseen images.
-
 2. OBJECTIVES
-
 To collect and organize images of cats, dogs, and pandas.
 To preprocess and resize images into a standard format.
 To apply data augmentation to improve model performance.
@@ -59,7 +57,6 @@ dataset/
 The following code is for training and evaluating the ResNet18 classification model.
 
 File: train.py
-
 ```
 import os
 import torch
@@ -351,12 +348,10 @@ After setting up the Conda environment and installing the requirements in Visual
 
 python train.py
 After training completes and the model is saved, run:
-
 streamlit run app.py
 
 8. EXPECTED OUTPUT
-   
-GPU or CPU device information.
+   GPU or CPU device information.
 Dataset classes and image counts.
 Training loss and training accuracy for each epoch.
 Validation loss.
@@ -374,15 +369,10 @@ Interactive Streamlit application.
 Prediction confidence display.
 
 11. OUTPUT
-12. 
-13. <img width="1053" height="496" alt="Screenshot 2026-12-03 082319" src="https://github.com/user-attachments/assets/d45b0ed3-60af-4b9f-91bf-f8b18cb3206a" />
-
+ 13. <img width="1053" height="496" alt="Screenshot 2026-12-03 082319" src="https://github.com/user-attachments/assets/d45b0ed3-60af-4b9f-91bf-f8b18cb3206a" />
 <img width="1048" height="762" alt="Screenshot 2026-12-03 082337" src="https://github.com/user-attachments/assets/4cb2d48a-87a9-4b03-b682-38d936fff8f0" />
-
 <img width="905" height="708" alt="Screenshot 2026-12-03 082349" src="https://github.com/user-attachments/assets/b98dd6d8-4389-4330-8b0f-fdf64fe59fd4" />
-
 <img width="565" height="666" alt="Screenshot 2026-12-03 082359" src="https://github.com/user-attachments/assets/3bfa72da-670d-4f10-ba1b-57444a380b1f" />
-
 Result 
  The output is success
 
